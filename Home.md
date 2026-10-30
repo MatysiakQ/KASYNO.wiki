@@ -18,6 +18,7 @@ Projekt nie obsługuje prawdziwych pieniędzy, wypłat ani depozytów.
 - [Zasady pracy zespołu](Zasady-Pracy-Zespolu)
 - [Definition of Done](Definition-of-Done)
 - [Rejestr decyzji projektowych](Decyzje-Projektowe)
+- [Agenda pierwszego spotkania](Agenda-Startowa)
 
 ## 📖 Słownik
 
