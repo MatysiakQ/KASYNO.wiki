@@ -19,6 +19,7 @@ Projekt nie obsługuje prawdziwych pieniędzy, wypłat ani depozytów.
 - [Definition of Done](Definition-of-Done)
 - [Rejestr decyzji projektowych](Decyzje-Projektowe)
 - [Agenda pierwszego spotkania](Agenda-Startowa)
+- [Kanban projektu](Kanban)
 
 ## 📖 Słownik
 
