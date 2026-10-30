@@ -1,5 +1,11 @@
 # 🏗️ Architektura i bezpieczeństwo
 
+## Stack technologiczny
+
+- **Frontend:** React + TypeScript
+- **Backend:** Python
+- **Baza danych:** PostgreSQL
+
 ## Podział odpowiedzialności
 
 - **Frontend:** prezentuje stan, wysyła żądania i odtwarza animację wyniku.
