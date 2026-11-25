@@ -5,7 +5,7 @@ Celem spotkania nie jest napisanie kodu. Celem jest ustalenie, **co budujemy, kt
 ## Proponowany przebieg
 
 1. **Cel projektu i granice zakresu — 10 min**
-   - potwierdzić, że MVP używa wyłącznie wirtualnych żetonów,
+   - potwierdzić zakres gier, salda i płatności,
    - ustalić, czego nie robimy w pierwszej wersji.
 2. **Przegląd MVP — 15 min**
    - ruletka, slot, portfel, logowanie, historia,
@@ -24,25 +24,24 @@ Celem spotkania nie jest napisanie kodu. Celem jest ustalenie, **co budujemy, kt
    - przypisać osoby i kolejność,
    - wybrać pierwsze zadanie typu „vertical slice”.
 
-## Macierz ról do uzupełnienia
+## Podział ról
 
-Jedna osoba może mieć kilka ról. Każdy obszar powinien mieć właściciela i zastępcę.
+Jedna osoba może pełnić kilka funkcji. Uzgodniony podział:
 
 | Obszar | Właściciel | Zastępca | Zakres odpowiedzialności |
 |---|---|---|---|
-| Koordynacja projektu | Do ustalenia | Do ustalenia | priorytety, spotkania, blokery |
-| Frontend React/TypeScript | Do ustalenia | Do ustalenia | widoki, stan UI, integracja API |
-| Backend Python | Do ustalenia | Do ustalenia | API, reguły gier, autoryzacja |
-| PostgreSQL/data | Do ustalenia | Do ustalenia | model, migracje, transakcje, backup |
-| QA/testy | Do ustalenia | Do ustalenia | scenariusze, regresja, kryteria akceptacji |
-| DevOps/CI | Do ustalenia | Do ustalenia | workflowy, środowiska, deployment |
-| Dokumentacja | Do ustalenia | Do ustalenia | wiki, decyzje, README, changelog |
+| Koordynacja, frontend i animacje | Adam | — | interfejs, priorytety, dokumentacja, prezentacja |
+| Backend — sesje i logowanie | Łukasz | — | FastAPI, sesje, logowanie i płatności |
+| Backend — gry | Dzeju | — | ruletka, automat i logika gier |
+| PostgreSQL/data | Kacper | — | model, migracje, historia, logi i statystyki |
+| DevOps | Łukasz | — | Docker, prywatny serwer i wdrażanie |
+| Testowanie | Każdy członek zespołu | — | testowanie funkcji i weryfikacja wdrożenia po większych zmianach |
 
 ## Wynik spotkania
 
 Po spotkaniu muszą istnieć:
 
-- uzupełniona macierz ról,
+- potwierdzony podział ról,
 - zamknięte lub opisane decyzje z issue #1,
 - zaakceptowany zakres MVP,
 - przypisane pierwsze issue’y i milestone,

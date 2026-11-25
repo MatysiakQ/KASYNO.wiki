@@ -4,9 +4,9 @@ Witamy w dokumentacji projektu **Kasyno Online**. Wiki opisuje zakres MVP, regu�
 
 ## 🎯 Cel projektu
 
-Stworzenie webowej aplikacji symulującej kasyno z **wirtualną walutą**, obejmującej ruletkę europejską i sloty. Wynik gry jest rozstrzygany po stronie backendu, a frontend prezentuje wynik i animację.
+Stworzenie webowej aplikacji kasynowej obejmującej ruletkę europejską i automat do gry. Użytkownicy będą mogli zakładać konta, korzystać z portfela, grać oraz przeglądać historię rozgrywek. Projekt zakłada płatności i depozyty; BLIK nie będzie obsługiwany.
 
-Projekt nie obsługuje prawdziwych pieniędzy, wypłat ani depozytów.
+Saldo i stawki są prowadzone w złotych polskich, natomiast łączna suma wygranych w profilu gracza jest prezentowana w pesos. Wynik gry i rozliczenie salda są obsługiwane przez backend.
 
 ## 🧭 Najważniejsze strony
 
@@ -24,8 +24,8 @@ Projekt nie obsługuje prawdziwych pieniędzy, wypłat ani depozytów.
 ## 📖 Słownik
 
 - **Gracz (User):** zarejestrowany użytkownik aplikacji.
-- **Żeton (Token):** wirtualna waluta używana do gry.
-- **Zakład (Bet):** kwota żetonów postawiona w pojedynczej rundzie.
+- **Saldo:** środki użytkownika prowadzone w złotych polskich.
+- **Zakład (Bet):** kwota postawiona w pojedynczej rundzie.
 - **Runda (Round):** pojedyncze rozstrzygnięcie zakładu.
 - **RTP (Return to Player):** długoterminowy procent zakładów zwracany graczom.
 - **Payline:** linia symboli, która może wygenerować wygraną w slocie.

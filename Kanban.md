@@ -2,7 +2,7 @@
 
 ## Stan konfiguracji
 
-Docelowo używamy **GitHub Projects (Projects v2)** powiązanego z repozytorium `MatysiakQ/KASYNO`. Obecne issue’y mają już etykiety statusu jako bezpieczny fallback do czasu utworzenia tablicy.
+Używamy gotowej tablicy **GitHub Projects (Projects v2)** powiązanej z repozytorium `MatysiakQ/KASYNO`. Etykiety statusu na issue’ach są dodatkową informacją o stanie pracy.
 
 ## Kolumny / statusy
 
@@ -40,17 +40,6 @@ Docelowo używamy **GitHub Projects (Projects v2)** powiązanego z repozytorium 
 - `Blocked` wymaga komentarza z przyczyną, właścicielem i następnym krokiem.
 - Zmiana statusu powinna odpowiadać rzeczywistemu stanowi pracy.
 
-## Utworzenie tablicy
+## Konfiguracja tablicy
 
-Osoba z uprawnieniami do Projects tworzy projekt użytkownika lub organizacji:
-
-1. GitHub → Projects → **New project** → Board.
-2. Nazwa: `KASYNO — Development Board`.
-3. Dodaj repozytorium `MatysiakQ/KASYNO` jako źródło issue’ów.
-4. Zostaw statusy w kolejności z tej strony; dodaj `Blocked` i `QA`.
-5. Dodaj pola `Priority`, `Area`, `Size`, `Milestone`, `Assignee`.
-6. Dodaj widoki `MVP Board`, `Backlog`, `Bugs`, `Documentation`.
-7. Włącz automatyczne dodawanie nowych issue’ów z repozytorium.
-8. Przypnij issue #1–#6 do projektu i ustaw ich status na `Backlog`.
-
-Jeśli Projects v2 nie jest dostępne dla konta, używamy tymczasowo statusowych etykiet `status:*` i filtrowania issue’ów.
+Tablica jest gotowa i powiązana z repozytorium. Używa statusów oraz pól opisanych powyżej. Issue #1–#6 należą do początkowego backlogu; nowe issue’y dodajemy do tablicy i aktualizujemy ich status zgodnie z rzeczywistym postępem.

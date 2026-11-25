@@ -3,19 +3,19 @@
 ## Zakres MVP
 
 1. Rejestracja i logowanie użytkownika.
-2. Portfel z wirtualnymi żetonami i bonusem startowym.
+2. Portfel prowadzony w złotych polskich, bonusy i historia operacji.
 3. Ruletka europejska w trybie solo.
 4. Jeden prosty slot 3x3 z ustaloną tabelą wypłat.
-5. Historia rund i transakcji.
+5. Historia rund i transakcji oraz panel administracyjny ze statystykami.
 6. Walidacja backendowa, testy reguł gry i ochrona przed ujemnym saldem.
+7. Płatności i depozyty; bez obsługi BLIK.
 
 ## Poza MVP
 
-- prawdziwe pieniądze, depozyty i wypłaty,
 - multiplayer na żywo,
 - wiele maszyn slotowych,
 - rankingi, czat i system turniejowy,
-- panel administracyjny.
+- dodatkowe gry, w tym blackjack.
 
 ## Kolejność realizacji
 

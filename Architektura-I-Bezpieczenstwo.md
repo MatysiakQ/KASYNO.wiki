@@ -3,7 +3,7 @@
 ## Stack technologiczny
 
 - **Frontend:** React + TypeScript
-- **Backend:** Python
+- **Backend:** FastAPI
 - **Baza danych:** PostgreSQL
 
 ## Podział odpowiedzialności
@@ -11,6 +11,8 @@
 - **Frontend:** prezentuje stan, wysyła żądania i odtwarza animację wyniku.
 - **Backend:** uwierzytelnia użytkownika, waliduje zakład, losuje wynik, rozlicza portfel i zapisuje historię.
 - **Baza danych:** przechowuje użytkowników, portfele, rundy i transakcje.
+
+Projekt jest uruchamiany w kontenerach Docker na prywatnym serwerze zespołu. Łukasz odpowiada za konfigurację serwera i wdrażanie.
 
 Frontend nigdy nie może przesyłać wyniku gry ani kwoty wygranej jako wartości zaufanej.
 
